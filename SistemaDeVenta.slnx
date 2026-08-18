@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Backend/src/SistemaDeVenta.API/SistemaDeVenta.API.csproj" />
+    <Project Path="Backend/src/SistemaDeVenta.Application/SistemaDeVenta.Application.csproj" />
+    <Project Path="Backend/src/SistemaDeVenta.Domain/SistemaDeVenta.Domain.csproj" />
+    <Project Path="Backend/src/SistemaDeVenta.Infrastructura/SistemaDeVenta.Infrastructura.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Backend/tests/SistemaDeVenta.Tests/SistemaDeVenta.Tests.csproj" />
+  </Folder>
+</Solution>
